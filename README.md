@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi 👋, I'm Sakthi Devi
 
-<!--
-**Sakthidevi0312/Sakthidevi0312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Final Year EEE Student | IoT & AI Enthusiast | Embedded Systems Developer
 
-Here are some ideas to get you started:
+🔹 Passionate about IoT, AI, Embedded Systems, and Smart Monitoring Applications  
+🔹 Working on ESP32, MQTT, OpenCV, Python, and AI-based Projects  
+🔹 Interested in Real-Time Monitoring, Computer Vision, and Automation Systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Technical Skills
+
+### Programming Languages
+- Python
+- C
+- C++
+- Java
+- SQL
+
+### Embedded & IoT
+- ESP32
+- Arduino
+- MQTT
+- Sensor Integration
+- IoT Monitoring Systems
+
+### AI & Software
+- OpenCV
+- MediaPipe
+- Flask
+- Machine Learning Basics
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 AI Women Safety Surveillance System
+AI-based surveillance system using OpenCV and Python for abnormal activity detection and emergency alerts.
+
+### 🔹 Groundwater Monitoring System
+ESP32 + MQTT based groundwater monitoring system for real-time sensor data collection.
+
+### 🔹 Smart Irrigation System
+IoT-based irrigation monitoring using soil moisture sensors and ESP32.
+
+
+---
+
+## 🏆 Achievements
+
+🥈 Second Prize — Fluid Hackathon, KPR Institute of Engineering and Technology  
+🥉 Third Prize — Naan Mudhalavan Hackathon (Zonal Final Level)
+
+---
+
+## 📜 Certifications
+
+- IBM SkillsBuild — Artificial Intelligence Fundamentals
+- Microsoft — Introduction to Machine Learning Concepts
+- TCS iON — Yuva AI for All
+- Simplilearn SkillUp — VLSI Fundamentals
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/sakthidevi1203
+- Email: sakthidevi0312@gmail.com
+
+---
+
+⭐ Always learning and building new technology projects.
