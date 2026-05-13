@@ -43,8 +43,9 @@ ESP32 + MQTT based groundwater monitoring system for real-time sensor data colle
 ### 🔹 TDS Water Quality Monitoring
 IoT-based irrigation monitoring using soil moisture sensors and ESP32.
 
-
----
+###🔹 AI-Enhanced Hybrid EV Charging Station
+AI-based hybrid renewable energy EV charging system using ESP32, Python, solar and wind energy for smart charging management and Energy Opportunity Index (EOI) optimization.
+--
 
 ## 🏆 Achievements
 
