@@ -40,7 +40,7 @@ AI-based surveillance system using OpenCV and Python for abnormal activity detec
 ### 🔹 Groundwater Monitoring System
 ESP32 + MQTT based groundwater monitoring system for real-time sensor data collection.
 
-### 🔹 Smart Irrigation System
+### 🔹 TDS Water Quality Monitoring
 IoT-based irrigation monitoring using soil moisture sensors and ESP32.
 
 
